@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stock Brief</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+
+<!-- 🔥 IMPORTANT FIX: defer so JS loads after HTML -->
+<script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="page">
+
+  <div class="masthead">
+    <div>
+      <h1>jayam's investment research</h1>
+      <div class="masthead-sub">Clean fundamentals. No hype. Just numbers.</div>
+    </div>
+    <div class="masthead-date" id="today-date"></div>
+  </div>
+
+  <!-- SEARCH -->
+  <div id="s-search">
+    <div class="search-wrap">
+      <div class="search-label">Enter a ticker to begin</div>
+
+      <div class="search-row">
+        <input id="q" type="text" placeholder="NVDA, AAPL, TSLA…" />
+        <button id="go-btn">Research</button>
+      </div>
+
+    </div>
+    <div class="disclaimer">Not financial advice · For educational purposes only</div>
+  </div>
+
+  <!-- LOADING -->
+  <div id="s-loading" style="display:none">
+    <div class="loading-wrap">
+      <div class="loading-ticker" id="l-ticker"></div>
+      <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+      <div class="loading-status" id="l-status">Fetching data…</div>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div id="s-brief" style="display:none">
+    <button class="back-btn" id="back-btn">← New search</button>
+    <div id="brief-out"></div>
+    <div class="disclaimer">Not financial advice · For educational purposes only</div>
+  </div>
+
+</div>
+</body>
+</html>
